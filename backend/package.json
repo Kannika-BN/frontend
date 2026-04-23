@@ -1,0 +1,29 @@
+{
+  "name": "salon-backend",
+  "version": "1.0.0",
+  "description": "Salon Appointment Booking System - Backend API",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "latest",
+    "mongoose": "latest",
+    "dotenv": "latest",
+    "bcryptjs": "latest",
+    "jsonwebtoken": "latest",
+    "cors": "latest",
+    "nodemailer": "latest",
+    "cloudinary": "latest",
+    "multer": "latest",
+    "multer-storage-cloudinary": "latest"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
